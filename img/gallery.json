@@ -1,5 +1,107 @@
 [
  {
+  "title": "МРТ шейного отдела с контрастом, 03.12",
+  "pdf": "pdf/12-MRT-sheynogo-otdela-03.12.pdf",
+  "pages": [
+   {
+    "full": "img/pm1.jpg",
+    "thumb": "img/pm1-t.jpg",
+    "w": 1200,
+    "h": 1494
+   }
+  ]
+ },
+ {
+  "title": "Елизаветинская больница, 20–30.11 (стр. 1–4 из 5)",
+  "pdf": "pdf/11-vypiska-elizavetinskaya-30.11.pdf",
+  "pages": [
+   {
+    "full": "img/pe1.jpg",
+    "thumb": "img/pe1-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pe2.jpg",
+    "thumb": "img/pe2-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pe3.jpg",
+    "thumb": "img/pe3-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pe4.jpg",
+    "thumb": "img/pe4-t.jpg",
+    "w": 1131,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "title": "РНХИ им. Поленова (Центр Алмазова), 05–17.11",
+  "pdf": "pdf/10-vypiska-RNHI-polenova-17.11.pdf",
+  "pages": [
+   {
+    "full": "img/pa1.jpg",
+    "thumb": "img/pa1-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pa2.jpg",
+    "thumb": "img/pa2-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pa3.jpg",
+    "thumb": "img/pa3-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pa4.jpg",
+    "thumb": "img/pa4-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pa5.jpg",
+    "thumb": "img/pa5-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pa6.jpg",
+    "thumb": "img/pa6-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pa7.jpg",
+    "thumb": "img/pa7-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pa8.jpg",
+    "thumb": "img/pa8-t.jpg",
+    "w": 1131,
+    "h": 1600
+   },
+   {
+    "full": "img/pa9.jpg",
+    "thumb": "img/pa9-t.jpg",
+    "w": 1131,
+    "h": 1600
+   }
+  ]
+ },
+ {
   "title": "Больница Св. Георгия, 04.11",
   "pdf": "pdf/09-vypiska-sv-georgiy-04.11.pdf",
   "pages": [
