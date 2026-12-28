@@ -250,7 +250,7 @@ function chip(box,label,key,val,on){const c=document.createElement("span");c.cla
 Object.entries(TYP).forEach(([k,v])=>chip("ft",v+" ("+D.filter(o=>o.typ==k).length+")","t",k,st.t.has(k)));
 PB.forEach((x,i)=>chip("fp",x[0],"p",i,false));MB.forEach((x,i)=>chip("fm",x[0],"m",i,false));
 let map=null,layer=null;
-try{map=L.map("map").setView([59.93,30.3],9);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);layer=L.layerGroup().addTo(map)}catch(e){document.getElementById("map").innerHTML="<p style='padding:20px'>Карта не загрузилась. Список ниже работает.</p>"}
+try{map=L.map("map").setView([59.93,30.3],9);map.attributionControl.setPrefix(false);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map);layer=L.layerGroup().addTo(map)}catch(e){document.getElementById("map").innerHTML="<p style='padding:20px'>Карта не загрузилась. Список ниже работает.</p>"}
 const pos={};D.forEach((o,i)=>{if(!o.lat)return;const k=(+o.lat).toFixed(4)+","+(+o.lng).toFixed(4);pos[k]=(pos[k]||0)+1;const n=pos[k]-1;o._la=+o.lat+(n?0.0009*Math.sin(n*2.1):0);o._ln=+o.lng+(n?0.0015*Math.cos(n*2.1):0)});
 function pop(o,i){const g=(o.G||[])[0];return `${g?`<img src="${esc(g[0])}" loading="lazy">`:""}<b>${esc(o.n)}</b><br><span class="sc" style="background:${col(o.score)}">${o.score}</span>${esc(TYP[o.typ])}<br>${esc(o.a)}<br>Тел.: ${esc(o.ph||"—")}<br><a href="#c${i}" onclick="setTimeout(()=>document.getElementById('c${i}').scrollIntoView(),0)">карточка ↓</a>`}
 const lab={med:"Медицина",care:"Уход как для папы",rev:"Отзывы",price:"Цена",access:"Доступность",red:"Тяжёлые жалобы"};
