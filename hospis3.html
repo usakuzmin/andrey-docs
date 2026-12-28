@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хоспис № 3 в Парголово</title>
+<style>
+:root{--bg:#f7f6f3;--card:#fff;--text:#1f2328;--muted:#5f6670;--line:#e3e1dc;--accent:#2f5d8a;--warn:#9a5b00;--warn-bg:#fff6e5;--bad:#b42318;--ok:#1a7f37;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181b;--card:#1f2226;--text:#e8e6e3;--muted:#a0a6ad;--line:#33373c;--accent:#7fb0e0;--warn:#f0b65a;--warn-bg:#2d2616;--bad:#ff7b72;--ok:#56d364;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16181b;--card:#1f2226;--text:#e8e6e3;--muted:#a0a6ad;--line:#33373c;--accent:#7fb0e0;--warn:#f0b65a;--warn-bg:#2d2616;--bad:#ff7b72;--ok:#56d364;color-scheme:dark}
+*{box-sizing:border-box}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header .wrap{padding-top:28px;padding-bottom:18px}
+h1{font-size:1.7rem;margin:0 0 6px}
+h2{font-size:1.3rem;margin:0 0 12px}
+h3{font-size:1.05rem;margin:18px 0 8px}
+.meta{color:var(--muted);font-size:.95rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px;padding-top:6px;padding-bottom:6px}
+nav a{white-space:nowrap;color:var(--accent);text-decoration:none;padding:6px 10px;border-radius:6px;font-size:.92rem}
+nav a:hover{background:var(--bg)}
+main .wrap{padding-top:20px;padding-bottom:60px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:0 0 18px;scroll-margin-top:60px}
+.note{background:var(--warn-bg);border:1px solid var(--warn);color:var(--text);border-radius:10px;padding:14px 16px;margin:0 0 18px}
+.note strong{color:var(--warn)}
+ol,ul{padding-left:1.3em;margin:8px 0}
+li{margin:4px 0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.hi{color:var(--bad);font-weight:600}
+.ok{color:var(--ok)}
+.miss{color:var(--bad);font-weight:600}
+.tag{display:inline-block;font-size:.78rem;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.key li{margin:8px 0}
+footer{color:var(--muted);font-size:.85rem;text-align:center;padding:10px 16px 40px}
+.gal-group h3 a{font-size:.85rem;font-weight:400;margin-left:8px;color:var(--accent)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}
+.gal button{padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;cursor:zoom-in;aspect-ratio:3/4}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.btns{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin:8px 0}
+.btn{display:block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);text-decoration:none;line-height:1.3}
+.btn small{display:block;color:var(--muted);font-size:.82rem}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--card)}.btn.main small{color:inherit;opacity:.85}
+#lb{position:fixed;inset:0;z-index:20;background:#000;display:none;flex-direction:column}
+#lb.on{display:flex}
+#lb .bar{display:flex;align-items:center;gap:8px;padding:8px 10px;color:#fff;font-size:14px;padding-top:max(8px,env(safe-area-inset-top))}
+#lb .bar span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#lb .bar a,#lb .bar button{color:#fff;background:#ffffff22;border:0;border-radius:8px;min-width:44px;height:44px;padding:0 12px;font-size:16px;text-decoration:none;display:flex;align-items:center;justify-content:center}
+#lb .view{flex:1;overflow:auto;touch-action:pan-x pan-y pinch-zoom;display:flex}
+#lb .view img{margin:auto;max-width:100%;max-height:100%;object-fit:contain;background:#fff}
+#lb.zoom .view img{max-width:none;max-height:none;width:200%}
+#lb .nav{display:flex;gap:8px;padding:8px 10px;padding-bottom:max(8px,env(safe-area-inset-bottom));position:static;border:0;background:none}
+#lb .nav button{flex:1;height:48px;border:0;border-radius:10px;background:#ffffff22;color:#fff;font-size:18px}
+@media print{nav{display:none}section{break-inside:avoid;border:none;padding:8px 0}body{background:#fff}}
+
+.card{border-top:1px solid var(--line);padding:14px 0}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3{margin:0 0 6px}
+.badge{display:inline-block;font-size:.78rem;padding:2px 8px;border-radius:999px;margin:0 4px 4px 0;border:1px solid var(--line)}
+.b-free{color:var(--ok);border-color:var(--ok)}
+.b-paid{color:var(--warn);border-color:var(--warn)}
+.b-type{color:var(--muted)}
+.row{margin:3px 0}
+.row b{color:var(--muted);font-weight:600}
+.src{font-size:.88rem;color:var(--muted)}
+.src a{color:var(--accent)}
+a{color:var(--accent)}
+a[href^="tel:"]{white-space:nowrap}
+
+#map{height:520px;border-radius:10px;border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{border:1px solid var(--line);border-radius:16px;padding:4px 11px;cursor:pointer;font-size:.9rem;background:var(--card);color:var(--text);user-select:none}
+.chip.on{background:#2f7fd0;color:#fff;border-color:#2f7fd0}
+.chips .lab{font-size:.85rem;color:var(--muted);align-self:center;margin-right:4px}
+#q{width:100%;max-width:380px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--text);font:inherit}
+.card{display:flex;gap:14px;border-top:1px solid var(--line);padding:14px 0}
+.ph{display:flex;flex-direction:column;gap:6px;flex:none;width:210px}
+.ph figure{margin:0;position:relative}
+.ph img{width:210px;height:140px;object-fit:cover;border-radius:8px;display:block;background:var(--bg)}
+.ph figcaption{position:absolute;left:6px;bottom:6px;background:#000a;color:#fff;font-size:.72rem;padding:1px 6px;border-radius:4px}
+.noimg{width:210px;height:140px;border-radius:8px;background:var(--bg);color:var(--muted);font-size:.8rem;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px}
+.card h3{margin:0 0 4px} .card p{margin:3px 0;font-size:.93rem}
+.sc{display:inline-block;min-width:44px;text-align:center;font-weight:700;border-radius:6px;padding:0 6px;color:#fff;margin-right:6px}
+.tp{display:inline-block;font-size:.78rem;border:1px solid var(--line);border-radius:10px;padding:0 7px;margin-right:6px;cursor:pointer}
+.bd{font-size:.86rem;margin:4px 0;border-collapse:collapse} .bd td{padding:1px 6px;vertical-align:top}
+.red{border-left:4px solid #c2410c;background:#c2410c14;padding:6px 10px;margin:6px 0;font-size:.9rem;border-radius:4px}
+.qq{border-left:4px solid #2f7fd0;background:#2f7fd014;padding:6px 10px;margin:6px 0;font-size:.9rem;border-radius:4px}
+details{font-size:.88rem;margin:4px 0}
+.tabs{display:flex;gap:4px;margin:10px 0 6px;flex-wrap:wrap} .tabs a{padding:6px 12px;border:1px solid var(--line);border-radius:8px 8px 0 0;text-decoration:none} .tabs a.on{background:var(--card);font-weight:700}
+.tab{display:none} .tab.on{display:block}
+h2.grp{margin-top:18px}
+.leaflet-popup-content{font-size:13px;line-height:1.4} .leaflet-popup-content img{width:240px;height:140px;object-fit:cover;border-radius:6px;display:block;margin-bottom:6px}
+@media (max-width:640px){.card{flex-direction:column}.ph{flex-direction:row;width:100%;overflow-x:auto}.ph img,.noimg{width:240px;height:160px;flex:none}#map{height:420px}}
+</style>
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.figs figure{margin:0}.figs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block}
+.figs figcaption{font-size:.88rem;margin-top:4px}.figs small{color:var(--muted)}
+.pro{color:var(--ok)}.con{color:var(--bad)}
+</style>
+</head><body>
+<header><div class="wrap"><h1>Хоспис № 3 в Парголово</h1>
+<div class="meta">СПб ГКУЗ «Хоспис № 3», государственный, бесплатный. Собрано 28.12.2026 по открытым источникам. Сайт хосписа у меня не открылся, поэтому его правила взяты из поисковых выдержек и копий на справочных сайтах. Всё важное проверить звонком.</div></div></header>
+<nav><div class="wrap"><a href="#kratko">Коротко</a><a href="#kontakty">Контакты</a><a href="#kogo">Кого берут</a><a href="#usloviya">Условия</a><a href="#otzyvy">Отзывы</a><a href="#foto">Фото</a><a href="#zvonok">Что спросить</a><a href="#src">Источники</a></div></nav>
+<main><div class="wrap">
+
+<section id="kratko"><h2>Коротко</h2>
+<ul class="key">
+<li>В Парголово <b>один хоспис</b>: Хоспис № 3, ул. Ломоносова, 76, лит. Б. Остальное в Парголово (на той же улице «Вдохновение», «Добро», «Вита» и др.) это частные пансионаты, не хосписы.</li>
+<li><b>Главный риск для папы:</b> на сайте хосписа и в его копиях условие приёма: <b>гистологически подтверждённый рак IV клинической группы</b> и прописка в Петербурге. При этом уполномоченный по правам человека в 2023 году писал, что хоспис берёт и <b>неонкологических</b> больных (после тяжёлых инсультов, переломов шейки бедра), онкологическое отделение там отдельное. Что верно сейчас, узнаётся только звонком.</li>
+<li><b>Отзывы в основном хорошие</b>: на Яндексе 4,7 (64 отзыва, 52 из них на 4–5). Хвалят заведующую, чистоту, отсутствие запаха, питание 5 раз в день. Жалобы повторяются: <b>слишком сильные успокоительные и обезболивание</b> («пациент спит, никого не узнаёт»), ограничения посещений, отдельные грубые сотрудники, старое здание.</li>
+<li>Срок пребывания обычно <b>21–28 дней</b>, его продлевают; в отзывах люди лежали от нескольких дней до 6 месяцев.</li>
+<li>Принимают документы у родственников <b>без больного</b>, по будням с 10:00 до 12:00; по отзывам часто кладут в тот же или на следующий день, хоспис может сам прислать транспорт.</li>
+</ul></section>
+
+<section id="kontakty"><h2>Контакты и как попасть</h2>
+<div class="row"><b>Адрес:</b> 194362, Санкт-Петербург, пос. Парголово, ул. Ломоносова, 76, лит. Б (Выборгский район). <a href="https://yandex.ru/maps/org/spb_gkuz_khospis_3/1107992759/" target="_blank">Яндекс Карты</a></div>
+<div class="row"><b>Справочная, госпитализация, выездная служба:</b> <a href="tel:+78125948229">(812) 594-82-29</a></div>
+<div class="row"><b>Транспортировка лежачих:</b> <a href="tel:+78129323058">(812) 932-30-58</a> <span class="tag">только по справочнику apeterburg, не проверено</span></div>
+<div class="row"><b>Почта:</b> hospis3@zdrav.spb.ru · <b>Сайт:</b> hospis3.vyb.gov.spb.ru (у меня не открывается, возможно, закрыт для зарубежных адресов)</div>
+<div class="row"><b>Приём родственников:</b> врач-онколог, понедельник–пятница, 10:00–12:00 (на одном справочнике 10:00–11:00). Приходить с документами, больного везти не нужно.</div>
+<div class="row"><b>Документы</b> (по копии правил сайта): паспорт с регистрацией в СПб; сведения об инвалидности; число больничных листов за 12 месяцев; выписки и заключения, анализы. Для онкологии: гистологическое подтверждение и IV клиническая группа.</div>
+<div class="row"><b>Руководство:</b> главный врач Лебединец Александр Иванович (по справочникам; в отзывах 2025 года главврачом назван Дронов Константин Викторович). Заведующая отделением, которую хвалят почти во всех отзывах: Васильева Екатерина Владимировна, онколог. В отзывах 2026 года заведующей называют также Давиденко Ольгу Владимировну.</div>
+<div class="row"><b>Дорога:</b> до ближайшей остановки больше 2 км, тротуара нет (уполномоченный, 2023). В одном отзыве: мобильная связь в здании плохая.</div>
+</section>
+
+<section id="kogo"><h2>Кого берут и из каких районов</h2>
+<div class="tbl"><table>
+<tr><th>Вопрос</th><th>Что известно</th><th>Источник</th></tr>
+<tr><td>Профиль</td><td>Официально «хоспис для онкологических больных»: приём ведёт онколог, «родственников онкобольных». Уполномоченный (2023): есть и неонкологические пациенты, после инсультов и переломов, онкологию держат отдельно.</td><td>выдержка с сайта хосписа (Bing); upchspb.ru, 04.09.2023</td></tr>
+<tr><td>Нужен ли подтверждённый рак</td><td class="hi">По копии правил: да, гистологически подтверждённый, IV клиническая группа. Неясно, относится ли это к неонкологическим койкам.</td><td>apeterburg.com (копия правил сайта)</td></tr>
+<tr><td>Районы</td><td>Закреплены Выборгский и Красногвардейский. С 01.03.2025 по 28.02.2027, пока закрыт стационар Хосписа № 4, ещё Калининский и Петроградский (вместе с Хосписом № 1 и ГБ № 20). По словам 2023 года и по справочнику, госпитализируют жителей всего города.</td><td>upchspb.ru 2023; hospice4.tw1.ru; apeterburg.com</td></tr>
+<tr><td>Платно или нет</td><td>Бесплатно, лекарства и подгузники выдают. Хоспис казённый, работает за счёт бюджета, а не ОМС (поэтому по телефону могут сказать «не по ОМС»).</td><td>отзывы Яндекс, ПроДокторов</td></tr>
+<tr><td>Выездная служба</td><td>Есть, после выписки наблюдают дома, но только в Выборгском районе.</td><td>upchspb.ru 2023; hospes.ru</td></tr>
+</table></div></section>
+
+<section id="usloviya"><h2>Условия</h2>
+<ul>
+<li><b>30 коек</b>, палаты на 2, 3 и 4 места, в каждой свой санузел и душ. Кровати с электроприводом, противопролежневые матрасы, тревожная кнопка у кровати, телевизор, холодильник.</li>
+<li><b>Питание 5 раз в день</b>, своя кухня. Диеты есть, тем, кто плохо глотает, перетирают еду.</li>
+<li><b>Срок:</b> курс 21–28 дней, потом выписка под наблюдение выездной службы или продление. В отзывах продлевали и держали до 6 месяцев (парализованный пациент).</li>
+<li><b>Посещения:</b> правила сайта: «вход в палату строго по одному человеку, в сменной обуви». В отзывах 2021–2023 годов: 15–20 минут в день, одного человека, вахтёр на входе не всегда пускает. В отзывах 2026 года: «посетителей пускают без ограничений», родственникам дают ухаживать самим. Уточнить.</li>
+<li><b>Персонал:</b> в 2023 году младших медсестёр было около 45% от штата, врачей около 70%. По данным сайта на 15.05.2026, в хосписе 51 сотрудник, из них 6 врачей. Есть психолог и православный священник.</li>
+<li><b>Здание</b> старое, ремонт устаревший; это отмечают и довольные, и недовольные. Внутри чисто, много цветов, во дворе навесы со скамейками для прогулок.</li>
+</ul></section>
+
+<section id="otzyvy"><h2>Отзывы</h2>
+<div class="tbl"><table>
+<tr><th>Площадка</th><th>Оценка</th><th>Отзывов</th><th>Комментарий</th></tr>
+<tr><td><a href="https://yandex.ru/maps/org/spb_gkuz_khospis_3/1107992759/reviews/" target="_blank">Яндекс Карты</a></td><td>4,7</td><td>64</td><td>Прочитал все: 49 на 5, 3 на 4, 2 на 2, 10 на 1. За 2025–2026 годы 21 хороший и 4 плохих.</td></tr>
+<tr><td><a href="https://prodoctorov.ru/spb/lpu/22214-hospis-3/" target="_blank">ПроДокторов</a></td><td>2,4</td><td>101</td><td>Низкий балл из-за старых резких отзывов 2015–2019 годов; из 100 прочитанных около 85 положительных. Сайт ставит проверку «не робот», часть прочитана через выгрузку.</td></tr>
+<tr><td><a href="https://doctu.ru/spb/clinic/hospis-3" target="_blank">Doctu</a></td><td>4,8</td><td>24</td><td>Видны 3, все положительные (2025–2026).</td></tr>
+<tr><td>2ГИС</td><td>5,0</td><td>2 оценки</td><td>Один отзыв, 12.2025: «очень тёплое отношение».</td></tr>
+<tr><td><a href="https://apeterburg.com/med/xospis-3-kalininskaya" target="_blank">apeterburg</a></td><td>без балла</td><td>12</td><td>9 благодарностей, 3 жалобы (2019), на жалобы отвечала волонтёр.</td></tr>
+<tr><td>Zoon, med-otzyv, yell, napopravku</td><td colspan="3">Не открылись (страница удалена или закрыта для меня). Krasotaimedicina: отзывов нет.</td></tr>
+</table></div>
+<h3 class="pro">Что хвалят (почти в каждом отзыве)</h3>
+<ul>
+<li>Заведующую Е. В. Васильеву: быстро принимает, всё объясняет, всегда на телефоне. Врачей Г. Е. Шульгу, А. А. Горохова, Е. С. Наумов.</li>
+<li>Чистота, нет запаха, бельё меняют, лежачих моют, переодевают, кормят с ложки.</li>
+<li>Обезболивание подбирают, многим становится легче; несколько человек забрали домой с улучшением (через 3 недели, 6 недель).</li>
+<li>Без бюрократии: приняли в день обращения, прислали машину и санитаров.</li>
+</ul>
+<h3 class="con">На что жалуются</h3>
+<ul>
+<li><b>Седация:</b> «за 5 дней человека было не узнать, никого не узнавал» (январь 2026), «закалывают уколами, горсть таблеток» (2024), «доза морфия очень высокая» по словам врачей Хосписа № 1 (2024). Это самая частая жалоба, и для папы со спутанностью она важна.</li>
+<li><b>Фиксация к кровати</b> беспокойного пациента (2024), синяки «бьётся о поручни» (2019, 2022).</li>
+<li><b>Посещения</b>: 15 минут, по одному, грубый вахтёр (2021–2023).</li>
+<li>Отдельные грубые медсёстры, не сообщили родным о смерти (2021), пропала одежда, обвинение в поборах (один отзыв 2025, без подтверждения).</li>
+<li>Старое здание, проводка, нет психолога (2024).</li>
+</ul>
+<p class="meta">Отзывы почти все от родственников онкобольных. Об уходе за пациентами с шунтом, катетером или делирием без онкологии отзывов не нашёл.</p>
+</section>
+
+<section id="foto"><h2>Фото</h2>
+<p class="meta">Фото палат есть только на hospes.ru (2022). На Яндексе 4 фото: фасад, вход, дверь палаты, улица. Нажмите, чтобы открыть крупно.</p>
+<div class="figs"><figure><a href="img/hospis3/fasad-vesna.jpg" target="_blank"><img src="img/hospis3/fasad-vesna-t.jpg" alt="Главный вход, весна" loading="lazy"></a><figcaption>Главный вход, весна<br><small>Яндекс Карты</small></figcaption></figure><figure><a href="img/hospis3/vhod.jpg" target="_blank"><img src="img/hospis3/vhod-t.jpg" alt="Крыльцо и пандус" loading="lazy"></a><figcaption>Крыльцо и пандус<br><small>Яндекс Карты</small></figcaption></figure><figure><a href="img/hospis3/palata.jpg" target="_blank"><img src="img/hospis3/palata-t.jpg" alt="Палата: функциональные кровати с «журавликами», стул-туалет, телевизор" loading="lazy"></a><figcaption>Палата: функциональные кровати с «журавликами», стул-туалет, телевизор<br><small>hospes.ru, 2022</small></figcaption></figure><figure><a href="img/hospis3/koridor.jpg" target="_blank"><img src="img/hospis3/koridor-t.jpg" alt="Коридор с цветами, пост медсестры" loading="lazy"></a><figcaption>Коридор с цветами, пост медсестры<br><small>hospes.ru, 2022</small></figcaption></figure><figure><a href="img/hospis3/koridor-palata.jpg" target="_blank"><img src="img/hospis3/koridor-palata-t.jpg" alt="Вход в палату № 2" loading="lazy"></a><figcaption>Вход в палату № 2<br><small>Яндекс Карты</small></figcaption></figure><figure><a href="img/hospis3/dvor-kacheli.jpg" target="_blank"><img src="img/hospis3/dvor-kacheli-t.jpg" alt="Двор: навесы и скамейки-качели для прогулок" loading="lazy"></a><figcaption>Двор: навесы и скамейки-качели для прогулок<br><small>hospes.ru, 2022</small></figcaption></figure><figure><a href="img/hospis3/dvor-zima.jpg" target="_blank"><img src="img/hospis3/dvor-zima-t.jpg" alt="Корпус и двор зимой" loading="lazy"></a><figcaption>Корпус и двор зимой<br><small>hospes.ru, 2022</small></figcaption></figure><figure><a href="img/hospis3/territoriya-ulica.jpg" target="_blank"><img src="img/hospis3/territoriya-ulica-t.jpg" alt="Улица у хосписа, вход на территорию" loading="lazy"></a><figcaption>Улица у хосписа, вход на территорию<br><small>Яндекс Карты</small></figcaption></figure></div>
+<p class="meta">Что видно на фото палаты: функциональные кровати с подъёмником-«журавликом», стул-туалет, тумбочки, телевизор, шторы; в коридоре пост медсестры и раковина. Ремонт старый, но чисто.</p>
+</section>
+
+<section id="zvonok"><h2>Что спросить по телефону (812) 594-82-29</h2>
+<ol>
+<li>Берёте ли пациента <b>без гистологически подтверждённой онкологии</b>, с неврологическим диагнозом, с паллиативным статусом от врачебной комиссии? Есть ли у вас неонкологические койки?</li>
+<li>Берёте ли <b>переводом из больницы</b> (КБ РАН), без выписки домой? Кто подаёт документы и какие?</li>
+<li>Берёте ли с <b>вентрикулоперитонеальным шунтом</b>, мочевым катетером, со спутанностью сознания по ночам? Кто следит за шунтом, есть ли невролог или договор с нейрохирургом?</li>
+<li>Наш район входит в ваши? Если нет, куда направляете?</li>
+<li>Сколько сейчас ждать места? Принимаете ли в праздники 31.12–11.01?</li>
+<li>Посещения сейчас: часы, сколько человек, можно ли родственнику оставаться ухаживать?</li>
+<li>Как подбираете седацию: согласуете ли с родственниками, можно ли без сильных успокоительных?</li>
+<li>Срок пребывания и продление, что потом: выездная служба или перевод?</li>
+</ol></section>
+
+<section id="src"><h2>Источники</h2>
+<ul class="src">
+<li>Сайт хосписа hospis3.vyb.gov.spb.ru: страницы «Госпитализация», «График работы», «Врачи» по выдержкам поиска Bing (сам сайт не открылся)</li>
+<li><a href="https://apeterburg.com/med/xospis-3-kalininskaya" target="_blank">apeterburg.com</a>: копия правил приёма, телефоны, 12 отзывов</li>
+<li><a href="https://upchspb.ru/news/khospis-3-pomoshch-kogda-nadezhdy-net/" target="_blank">Уполномоченный по правам человека в СПб, 04.09.2023</a>: районы, койки, неонкологические пациенты, штат</li>
+<li><a href="http://hospice4.tw1.ru/" target="_blank">Хоспис № 4</a>: закрытие стационара до 28.02.2027, перенаправление в Хоспис № 1, № 3 и ГБ № 20</li>
+<li><a href="https://hospes.ru/katalog-hospisov/spb-gkuz-hospis-3/" target="_blank">hospes.ru</a>: палаты, койки, фото 2022</li>
+<li><a href="https://yandex.ru/maps/org/spb_gkuz_khospis_3/1107992759/reviews/" target="_blank">Яндекс Карты</a>, <a href="https://prodoctorov.ru/spb/lpu/22214-hospis-3/" target="_blank">ПроДокторов</a>, <a href="https://doctu.ru/spb/clinic/hospis-3" target="_blank">Doctu</a>, 2ГИС: отзывы и фото</li>
+</ul></section>
+
+</div></main>
+<footer>Сводка по открытым источникам, не медицинское заключение. 28.12.2026</footer>
+</body></html>
