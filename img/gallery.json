@@ -1,5 +1,65 @@
 [
  {
+  "title": "КБ РАН, этапный эпикриз 28.12",
+  "pdf": "pdf/13-RAN-epikriz-28.12.pdf",
+  "pages": [
+   {
+    "full": "img/pr1.jpg",
+    "thumb": "img/pr1-t.jpg",
+    "w": 1202,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "title": "КБ РАН, консилиум (онкологическая комиссия) 28.12",
+  "pdf": "pdf/14-RAN-konsilium-28.12.pdf",
+  "pages": [
+   {
+    "full": "img/pk1.jpg",
+    "thumb": "img/pk1-t.jpg",
+    "w": 1202,
+    "h": 1600
+   },
+   {
+    "full": "img/pk2.jpg",
+    "thumb": "img/pk2-t.jpg",
+    "w": 1202,
+    "h": 1600
+   },
+   {
+    "full": "img/pk3.jpg",
+    "thumb": "img/pk3-t.jpg",
+    "w": 1202,
+    "h": 1600
+   }
+  ]
+ },
+ {
+  "title": "КБ РАН, анализы крови 22.12 и 28.12",
+  "pdf": "pdf/15-RAN-analizy-22-28.12.pdf",
+  "pages": [
+   {
+    "full": "img/pl1.jpg",
+    "thumb": "img/pl1-t.jpg",
+    "w": 1202,
+    "h": 1600
+   },
+   {
+    "full": "img/pl2.jpg",
+    "thumb": "img/pl2-t.jpg",
+    "w": 1202,
+    "h": 1600
+   },
+   {
+    "full": "img/pl3.jpg",
+    "thumb": "img/pl3-t.jpg",
+    "w": 1202,
+    "h": 1600
+   }
+  ]
+ },
+ {
   "title": "МРТ шейного отдела с контрастом, 03.12",
   "pdf": "pdf/12-MRT-sheynogo-otdela-03.12.pdf",
   "pages": [
