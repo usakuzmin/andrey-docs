@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Онкодиспансер и ЦАОП на пр. Ветеранов, 56</title>
+<style>
+:root{--bg:#f7f6f3;--card:#fff;--text:#1f2328;--muted:#5f6670;--line:#e3e1dc;--accent:#2f5d8a;--warn:#9a5b00;--warn-bg:#fff6e5;--bad:#b42318;--ok:#1a7f37;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181b;--card:#1f2226;--text:#e8e6e3;--muted:#a0a6ad;--line:#33373c;--accent:#7fb0e0;--warn:#f0b65a;--warn-bg:#2d2616;--bad:#ff7b72;--ok:#56d364;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16181b;--card:#1f2226;--text:#e8e6e3;--muted:#a0a6ad;--line:#33373c;--accent:#7fb0e0;--warn:#f0b65a;--warn-bg:#2d2616;--bad:#ff7b72;--ok:#56d364;color-scheme:dark}
+*{box-sizing:border-box}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header .wrap{padding-top:28px;padding-bottom:18px}
+h1{font-size:1.7rem;margin:0 0 6px}
+h2{font-size:1.3rem;margin:0 0 12px}
+h3{font-size:1.05rem;margin:18px 0 8px}
+.meta{color:var(--muted);font-size:.95rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px;padding-top:6px;padding-bottom:6px}
+nav a{white-space:nowrap;color:var(--accent);text-decoration:none;padding:6px 10px;border-radius:6px;font-size:.92rem}
+nav a:hover{background:var(--bg)}
+main .wrap{padding-top:20px;padding-bottom:60px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin:0 0 18px;scroll-margin-top:60px}
+.note{background:var(--warn-bg);border:1px solid var(--warn);color:var(--text);border-radius:10px;padding:14px 16px;margin:0 0 18px}
+.note strong{color:var(--warn)}
+ol,ul{padding-left:1.3em;margin:8px 0}
+li{margin:4px 0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.hi{color:var(--bad);font-weight:600}
+.ok{color:var(--ok)}
+.miss{color:var(--bad);font-weight:600}
+.tag{display:inline-block;font-size:.78rem;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.key li{margin:8px 0}
+footer{color:var(--muted);font-size:.85rem;text-align:center;padding:10px 16px 40px}
+.gal-group h3 a{font-size:.85rem;font-weight:400;margin-left:8px;color:var(--accent)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}
+.gal button{padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;cursor:zoom-in;aspect-ratio:3/4}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.btns{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin:8px 0}
+.btn{display:block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);text-decoration:none;line-height:1.3}
+.btn small{display:block;color:var(--muted);font-size:.82rem}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--card)}.btn.main small{color:inherit;opacity:.85}
+#lb{position:fixed;inset:0;z-index:20;background:#000;display:none;flex-direction:column}
+#lb.on{display:flex}
+#lb .bar{display:flex;align-items:center;gap:8px;padding:8px 10px;color:#fff;font-size:14px;padding-top:max(8px,env(safe-area-inset-top))}
+#lb .bar span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#lb .bar a,#lb .bar button{color:#fff;background:#ffffff22;border:0;border-radius:8px;min-width:44px;height:44px;padding:0 12px;font-size:16px;text-decoration:none;display:flex;align-items:center;justify-content:center}
+#lb .view{flex:1;overflow:auto;touch-action:pan-x pan-y pinch-zoom;display:flex}
+#lb .view img{margin:auto;max-width:100%;max-height:100%;object-fit:contain;background:#fff}
+#lb.zoom .view img{max-width:none;max-height:none;width:200%}
+#lb .nav{display:flex;gap:8px;padding:8px 10px;padding-bottom:max(8px,env(safe-area-inset-bottom));position:static;border:0;background:none}
+#lb .nav button{flex:1;height:48px;border:0;border-radius:10px;background:#ffffff22;color:#fff;font-size:18px}
+@media print{nav{display:none}section{break-inside:avoid;border:none;padding:8px 0}body{background:#fff}}
+
+.card{border-top:1px solid var(--line);padding:14px 0}
+.card:first-of-type{border-top:0;padding-top:0}
+.card h3{margin:0 0 6px}
+.badge{display:inline-block;font-size:.78rem;padding:2px 8px;border-radius:999px;margin:0 4px 4px 0;border:1px solid var(--line)}
+.b-free{color:var(--ok);border-color:var(--ok)}
+.b-paid{color:var(--warn);border-color:var(--warn)}
+.b-type{color:var(--muted)}
+.row{margin:3px 0}
+.row b{color:var(--muted);font-weight:600}
+.src{font-size:.88rem;color:var(--muted)}
+.src a{color:var(--accent)}
+a{color:var(--accent)}
+a[href^="tel:"]{white-space:nowrap}
+
+#map{height:520px;border-radius:10px;border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{border:1px solid var(--line);border-radius:16px;padding:4px 11px;cursor:pointer;font-size:.9rem;background:var(--card);color:var(--text);user-select:none}
+.chip.on{background:#2f7fd0;color:#fff;border-color:#2f7fd0}
+.chips .lab{font-size:.85rem;color:var(--muted);align-self:center;margin-right:4px}
+#q{width:100%;max-width:380px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--text);font:inherit}
+.card{display:flex;gap:14px;border-top:1px solid var(--line);padding:14px 0}
+.ph{display:flex;flex-direction:column;gap:6px;flex:none;width:210px}
+.ph figure{margin:0;position:relative}
+.ph img{width:210px;height:140px;object-fit:cover;border-radius:8px;display:block;background:var(--bg)}
+.ph figcaption{position:absolute;left:6px;bottom:6px;background:#000a;color:#fff;font-size:.72rem;padding:1px 6px;border-radius:4px}
+.noimg{width:210px;height:140px;border-radius:8px;background:var(--bg);color:var(--muted);font-size:.8rem;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px}
+.card h3{margin:0 0 4px} .card p{margin:3px 0;font-size:.93rem}
+.sc{display:inline-block;min-width:44px;text-align:center;font-weight:700;border-radius:6px;padding:0 6px;color:#fff;margin-right:6px}
+.tp{display:inline-block;font-size:.78rem;border:1px solid var(--line);border-radius:10px;padding:0 7px;margin-right:6px;cursor:pointer}
+.bd{font-size:.86rem;margin:4px 0;border-collapse:collapse} .bd td{padding:1px 6px;vertical-align:top}
+.red{border-left:4px solid #c2410c;background:#c2410c14;padding:6px 10px;margin:6px 0;font-size:.9rem;border-radius:4px}
+.qq{border-left:4px solid #2f7fd0;background:#2f7fd014;padding:6px 10px;margin:6px 0;font-size:.9rem;border-radius:4px}
+details{font-size:.88rem;margin:4px 0}
+.tabs{display:flex;gap:4px;margin:10px 0 6px;flex-wrap:wrap} .tabs a{padding:6px 12px;border:1px solid var(--line);border-radius:8px 8px 0 0;text-decoration:none} .tabs a.on{background:var(--card);font-weight:700}
+.tab{display:none} .tab.on{display:block}
+h2.grp{margin-top:18px}
+.leaflet-popup-content{font-size:13px;line-height:1.4} .leaflet-popup-content img{width:240px;height:140px;object-fit:cover;border-radius:6px;display:block;margin-bottom:6px}
+@media (max-width:640px){.card{flex-direction:column}.ph{flex-direction:row;width:100%;overflow-x:auto}.ph img,.noimg{width:240px;height:160px;flex:none}#map{height:420px}}
+</style>
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.figs figure{margin:0}.figs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block}
+.figs figcaption{font-size:.88rem;margin-top:4px}.figs small{color:var(--muted)}
+.pro{color:var(--ok)}.con{color:var(--bad)}
+</style>
+
+</head><body>
+<header><div class="wrap"><h1>Онкодиспансер и ЦАОП на пр. Ветеранов, 56</h1>
+<div class="meta">СПб ГБУЗ «Городской клинический онкологический диспансер» (ГКОД), государственный, по ОМС. Собрано 29.12.2026 по официальному сайту oncospb.ru, Яндекс Картам, 2ГИС, ПроДокторов и Doctu. Всё важное проверить звонком.</div></div></header>
+<nav><div class="wrap"><a href="#kratko">Коротко</a><a href="#papa">Подходит ли папе</a><a href="#kontakty">Контакты</a><a href="#profil">Что здесь лечат</a><a href="#otzyvy">Отзывы</a><a href="#foto">Фото</a><a href="#zvonok">Что спросить</a><a href="#src">Источники</a></div></nav>
+<main><div class="wrap">
+
+<section id="kratko"><h2>Коротко</h2>
+<ul class="key">
+<li>На скриншоте карточка 2ГИС <b>«Центр амбулаторной онкологической помощи»</b> (ЦАОП), 3,2 звезды. Это амбулаторный центр Кировского района, он входит в <b>Городской клинический онкологический диспансер</b> (ГКОД). На том же адресе, пр. Ветеранов, 56, стоит большой стационар ГКОД: светлое многоэтажное здание с газоном на первом и третьем фото карточки.</li>
+<li>Жёлтые старые корпуса на втором фото, скорее всего, вторая площадка ГКОД на <b>2-й Берёзовой аллее, 3/5</b> (Каменный остров). Там поликлиника диспансера и отделения лучевой терапии. Это моя догадка по фото, а не подпись в карточке.</li>
+<li><b>Главное для папы:</b> ГКОД лечит рак молочной железы, головы и шеи, ЖКТ, лёгких, кожи и костей, гинекологию и урологию. <b>Опухолей головного и спинного мозга в списке нет</b>, отделения нейроонкологии нет. <b>Паллиативного отделения и хосписа тоже нет.</b> Это не место для ухода и не место, где разберутся с очагом C1–C2.</li>
+<li>ЦАОП принимает только амбулаторно, по направлению 057/у-04 и с полисом ОМС, прикреплённым <b>к Кировскому району</b>. Пациента надо привезти. Для папы, который лежит в больнице РАН и может ехать только на носилках, это сейчас почти бесполезно.</li>
+<li><b>Отзывы о стационаре очень хорошие</b>: Яндекс 4,8 (491 отзыв), из 90 последних 67 на пять звёзд. Хвалят хирургов, чистоту, палаты с душем и туалетом, еду. <b>Плохие отзывы почти все про амбулаторную часть</b>: по записи ждут 2–5 часов, не дозвониться, колл-центр путает записи. На 2ГИС у самого ЦАОП 3,2: жалуются, что не работает телефон.</li>
+</ul></section>
+
+<section id="papa"><h2>Подходит ли это место папе</h2>
+<div class="tbl"><table>
+<tr><th>Что нужно папе</th><th>Есть ли в ГКОД</th></tr>
+<tr><td>Разобраться, что за очаг в стволе и спинном мозге (C1–C2), нужна ли биопсия</td><td class="hi">Нет. Опухоли ЦНС не в профиле диспансера. Этим занимаются нейрохирурги и нейроонкологи; у папы уже есть РНХИ им. Поленова.</td></tr>
+<tr><td>Лучевая терапия, если подтвердят опухоль спинного мозга</td><td>Отделения радиотерапии есть (№ 14, 16, 17 на Берёзовой аллее), но лечение опухолей ЦНС на сайте не упомянуто. Только звонком.</td></tr>
+<tr><td>Паллиативная помощь, обезболивание, уход</td><td class="hi">Отделения нет. Паллиативную помощь в Петербурге дают хосписы, паллиативные отделения больниц и выездные службы. Направление выдаёт поликлиника или врачебная комиссия больницы.</td></tr>
+<tr><td>Консультация онколога без перевозки</td><td>Только телемедицина «врач–врач»: запрос отправляет лечащий врач (то есть врач КБ РАН), сам пациент или родственники не могут. Заочно по документам родственников не консультируют.</td></tr>
+<tr><td>Если КТ тела найдёт опухоль вне нервной системы (например, в лёгком, и очаг окажется метастазом)</td><td class="ok">Тогда ГКОД профильный: консилиумы каждый день, химиотерапия, операции, лучевая терапия. Но только для своих районов (см. ниже) и по направлению.</td></tr>
+</table></div>
+<p class="meta">Районы, которые обслуживает ГКОД: Адмиралтейский, Кировский, Колпинский, Красносельский, Московский, Пушкинский, Петродворцовый, Петроградский, Фрунзенский и Центральный. ЦАОП на Ветеранов только Кировский. Остальные районы ведут другие онкоцентры города.</p>
+</section>
+
+<section id="kontakty"><h2>Контакты и как попасть</h2>
+<div class="row"><b>Адрес:</b> 198255, Санкт-Петербург, пр. Ветеранов, 56 (стационар и ЦАОП). Вторая площадка: 197022, 2-я Берёзовая аллея, 3/5 (поликлиника, лучевая терапия). <a href="https://yandex.ru/maps/org/gorodskoy_klinicheskiy_onkologicheskiy_dispanser/1115276267/" target="_blank">Яндекс Карты</a> · <a href="https://2gis.ru/spb/firm/70000001051057142" target="_blank">ЦАОП в 2ГИС</a></div>
+<div class="row"><b>Единый колл-центр (запись, справки):</b> <a href="tel:+78126070303">(812) 607-03-03</a>, пн–пт 8:00–19:00, сб 8:00–16:00. <b>ЦАОП:</b> после робота добавочный 7009.</div>
+<div class="row"><b>Приёмное отделение:</b> <a href="tel:+78126070681">(812) 607-06-81</a>, доб. 1. Приём на госпитализацию пн–пт 8:00–14:00.</div>
+<div class="row"><b>Почта:</b> goronkod@zdrav.spb.ru · <b>Сайт:</b> <a href="https://oncospb.ru/" target="_blank">oncospb.ru</a></div>
+<div class="row"><b>ЦАОП, часы:</b> пн–пт 8:30–20:00, сб 9:00–14:00. Вход от КПП прямо вдоль здания, рядом с центральным входом. Маломобильных проводят через приёмное отделение на 1-м этаже.</div>
+<div class="row"><b>Документы в ЦАОП:</b> полис ОМС с прикреплением к Кировскому району, направление 057/у-04 из районной поликлиники, паспорт, СНИЛС, все выписки и снимки.</div>
+<div class="row"><b>Посещения в стационаре:</b> ежедневно 17:00–19:00 через центральный вход, в сменной обуви (не бахилы) и маске. Детям до 14 лет нельзя. Выписки и гистологию выдают в приёмном 15:30–16:00.</div>
+<div class="row"><b>Дорога:</b> от м. «Проспект Ветеранов» одна остановка до ул. Лени Голикова, вход и въезд через КПП с ул. Лени Голикова. Есть платные палаты. По одному отзыву 2ГИС, раньше в этом здании была больница Кировского завода.</div>
+</section>
+
+<section id="profil"><h2>Что здесь лечат</h2>
+<ul>
+<li><b>Стационар:</b> 813 коек в 12 отделениях, из них 186 дневного стационара (данные Doctu). Хирургические отделения: молочная железа (№ 2), онкогинекология (№ 3), абдоминальная онкология (№ 4, 5), торакальная (№ 6), голова и шея (№ 7, 8), кости, кожа и мягкие ткани (№ 9), онкоурология (№ 19). Химиотерапия: № 10–13. Реанимация, эндоскопия, фотодинамическая терапия.</li>
+<li><b>Лучевая терапия:</b> отделения № 14, 16, 17 на 2-й Берёзовой аллее. Есть радионуклидное лечение (радий-223).</li>
+<li><b>ЦАОП:</b> приём онкологов и химиотерапевтов, КТ, МРТ, маммография, эндоскопия, биопсия, УЗИ, анализы; дневной стационар на 10 коек для химио-, гормоно- и иммунотерапии; консилиумы ежедневно. Принимает с <b>подозрением</b> на рак, подтверждённый диагноз для первого приёма не нужен.</li>
+<li><b>Чего нет в списке отделений:</b> нейроонкологии (опухоли головного и спинного мозга), паллиативного отделения, хосписа, выездной службы.</li>
+<li>Порядок: районная поликлиника или районный онколог → ЦАОП или ГКОД по направлению 057/у-04 → консилиум решает, лечить в стационаре или наблюдать.</li>
+</ul></section>
+
+<section id="otzyvy"><h2>Отзывы</h2>
+<div class="tbl"><table>
+<tr><th>Площадка</th><th>Оценка</th><th>Отзывов</th><th>Комментарий</th></tr>
+<tr><td><a href="https://yandex.ru/maps/org/gorodskoy_klinicheskiy_onkologicheskiy_dispanser/1115276267/reviews/" target="_blank">Яндекс, ГКОД Ветеранов 56</a></td><td>4,8</td><td>491 (799 оценок)</td><td>Прочитал 90 последних с текстом (окт. 2025 – дек. 2026): 67 на 5, по одному на 3 и 2, 21 на 1.</td></tr>
+<tr><td><a href="https://2gis.ru/spb/firm/70000001051057142" target="_blank">2ГИС, ЦАОП</a></td><td>3,2</td><td>4 (9 оценок)</td><td>Прочитал все: 2 хороших (химиотерапевт, медсестра), 2 плохих (телефон не отвечает, 2024 и 11.2026).</td></tr>
+<tr><td><a href="https://2gis.ru/spb/firm/5348552838731632" target="_blank">2ГИС, ГКОД</a></td><td>3,7</td><td>36</td><td>Прочитал все: 20 на 5, 1 на 4, 4 на 3, 1 на 2, 10 на 1.</td></tr>
+<tr><td><a href="https://prodoctorov.ru/spb/lpu/68671-gorodskoy-onkologicheskiy-dispanser-na-veteranov/" target="_blank">ПроДокторов</a></td><td>4,4</td><td>725</td><td>Видны только 3 свежих, все хорошие. По темам: качество лечения 86 похвал и 4 жалобы, сервис 15 похвал и 10 жалоб.</td></tr>
+<tr><td><a href="https://doctu.ru/spb/clinic/gorodskojj-klinicheskijj-onkologicheskijj-dispanser" target="_blank">Doctu</a></td><td>4,6</td><td>67</td><td>Видны 3, все хорошие (2026).</td></tr>
+<tr><td><a href="https://yandex.ru/maps/org/gorodskoy_klinicheskiy_onkologicheskiy_dispanser_poliklinicheskoye_otdeleniye/1446703788/" target="_blank">Яндекс, поликлиника на Берёзовой</a></td><td>4,4</td><td>431</td><td>Прочитал 20 последних: врачей хвалят, здание «требует реконструкции», очереди.</td></tr>
+<tr><td><a href="https://yandex.ru/maps/org/gorodskoy_klinicheskiy_onkologicheskiy_dispanser_dnevnoy_statsionar_meditsinskoy_reabilitatsii_15/170293149174/" target="_blank">Яндекс, Берёзовая (реабилитация и лучевая)</a></td><td>4,1</td><td>141</td><td>Прочитал 20: 10 на 5, 7 на 1. Хвалят лучевые отделения № 16 и 17, ругают запись и хамство.</td></tr>
+<tr><td>Zoon, peterburg2</td><td colspan="3">Не открылись.</td></tr>
+</table></div>
+<h3 class="pro">Что хвалят</h3>
+<ul>
+<li>Хирургов по именам: М. С. Шушания и С. В. Молчанов (гинекология, № 3), В. А. Скворцов и М. Ф. Чежин (молочная железа, № 2), Д. А. Алексеева и Г. М. Колчанов (голова и шея, № 8), торакальное отделение № 6. Анестезиолога В. В. Козлова.</li>
+<li>Чистота, палаты с отдельным душем и туалетом, функциональные кровати, холодильник и телевизор, светлые коридоры.</li>
+<li>Кормят хорошо («лучше, чем в других больницах»), есть платное кафе и аптечный киоск, парк с клумбами на территории.</li>
+<li>Быстро: от диагноза до консилиума неделя, до операции месяц (04.2026).</li>
+<li>Лучевая терапия на Берёзовой: врачи следят за пациентом (05.2026, 11.2025).</li>
+</ul>
+<h3 class="con">На что жалуются</h3>
+<ul>
+<li><b>Очереди на приём:</b> по записи ждут 2–5 часов (11.2026, 10.2026, 09.2026). «Мама не ходячая, сидеть тяжело», час–полтора в коридоре (07.2026, на Яндексе и 2ГИС).</li>
+<li><b>Запись и телефон:</b> колл-центр записывает к врачу в отпуске или запись теряется (08.2026, 04.2026), до ЦАОП не дозвониться (11.2026).</li>
+<li><b>Тяжёлым больным:</b> «врач выписал домой, потому что был совсем плох, через два дня умер» (04.2026); после химии отправили домой, человек умер (10.2026, 2ГИС); иммунотерапия при больной печени, смерть (06.2026, 08.2026); «маму сразу записали к хосписным» (12.2025, Берёзовая).</li>
+<li><b>Старый ремонт</b> в части отделений: «подлатанный интерьер СССР», рваное бельё, протёртые одеяла (09.2026, с фото). Поликлиника на Берёзовой: «ремонта давно не было», грязный туалет.</li>
+<li>С не-онкологическими болезнями отказывают: «здесь лечат рак» (07.2026). Платно без направления теперь не записаться (12.2026).</li>
+</ul>
+<p class="meta">Отзывы почти все от онкологических пациентов после операций и химиотерапии. Об уходе за лежачими, о пациентах с шунтом или опухолями нервной системы отзывов не нашёл.</p>
+</section>
+
+<section id="foto"><h2>Фото</h2>
+<p class="meta">Фото из отзывов на Яндекс Картах, 2026 год. Нажмите, чтобы открыть крупно. Официальных фото палат на сайте нет.</p>
+<div class="figs"><figure><a href="img/onko-veteranov/territoriya.jpg" target="_blank"><img src="img/onko-veteranov/territoriya-t.jpg" alt="Территория: аллея от КПП к корпусу" loading="lazy"></a><figcaption>Территория: аллея от КПП к корпусу<br><small>Яндекс, 08.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/korpus-cvety.jpg" target="_blank"><img src="img/onko-veteranov/korpus-cvety-t.jpg" alt="Главный корпус на Ветеранов, 56" loading="lazy"></a><figcaption>Главный корпус на Ветеранов, 56<br><small>Яндекс, 08.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/kpp-vhod.jpg" target="_blank"><img src="img/onko-veteranov/kpp-vhod-t.jpg" alt="КПП и въезд с ул. Лени Голикова" loading="lazy"></a><figcaption>КПП и въезд с ул. Лени Голикова<br><small>Яндекс, 08.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/holl-etazha.jpg" target="_blank"><img src="img/onko-veteranov/holl-etazha-t.jpg" alt="Холл отделения после ремонта" loading="lazy"></a><figcaption>Холл отделения после ремонта<br><small>Яндекс, 12.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/koridor-otdeleniya.jpg" target="_blank"><img src="img/onko-veteranov/koridor-otdeleniya-t.jpg" alt="Коридор отделения, пост" loading="lazy"></a><figcaption>Коридор отделения, пост<br><small>Яндекс, 08.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/palata-funkc-krovat.jpg" target="_blank"><img src="img/onko-veteranov/palata-funkc-krovat-t.jpg" alt="Палата: функциональная кровать с электроприводом, телевизор" loading="lazy"></a><figcaption>Палата: функциональная кровать с электроприводом, телевизор<br><small>Яндекс, 11.2026, торакальное отд., платная палата</small></figcaption></figure><figure><a href="img/onko-veteranov/palata-okno.jpg" target="_blank"><img src="img/onko-veteranov/palata-okno-t.jpg" alt="Палата: кондиционер, вид на район" loading="lazy"></a><figcaption>Палата: кондиционер, вид на район<br><small>Яндекс, 04.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/dush-tualet.jpg" target="_blank"><img src="img/onko-veteranov/dush-tualet-t.jpg" alt="Душ и туалет в палате" loading="lazy"></a><figcaption>Душ и туалет в палате<br><small>Яндекс, 11.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/holl-kafe.jpg" target="_blank"><img src="img/onko-veteranov/holl-kafe-t.jpg" alt="Холл первого этажа, кафе" loading="lazy"></a><figcaption>Холл первого этажа, кафе<br><small>Яндекс, 08.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/eda-obed.jpg" target="_blank"><img src="img/onko-veteranov/eda-obed-t.jpg" alt="Обед в отделении" loading="lazy"></a><figcaption>Обед в отделении<br><small>Яндекс, 11.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/staraya-krovat.jpg" target="_blank"><img src="img/onko-veteranov/staraya-krovat-t.jpg" alt="Старая механическая кровать" loading="lazy"></a><figcaption>Старая механическая кровать<br><small>Яндекс, 09.2026, отзыв на 3 звезды</small></figcaption></figure><figure><a href="img/onko-veteranov/staryy-remont.jpg" target="_blank"><img src="img/onko-veteranov/staryy-remont-t.jpg" alt="Старое бра, потёртые стены" loading="lazy"></a><figcaption>Старое бра, потёртые стены<br><small>Яндекс, 09.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/odeyalo.jpg" target="_blank"><img src="img/onko-veteranov/odeyalo-t.jpg" alt="Протёртое шерстяное одеяло" loading="lazy"></a><figcaption>Протёртое шерстяное одеяло<br><small>Яндекс, 09.2026</small></figcaption></figure><figure><a href="img/onko-veteranov/berezovaya-dvor.jpg" target="_blank"><img src="img/onko-veteranov/berezovaya-dvor-t.jpg" alt="Двор на 2-й Берёзовой аллее" loading="lazy"></a><figcaption>Двор на 2-й Берёзовой аллее<br><small>Яндекс, 10.2026</small></figcaption></figure></div>
+<p class="meta">Что видно: новая часть корпуса с хорошим ремонтом, палаты на 1–4 места (в отзывах), с функциональными кроватями, отдельным душем и туалетом, кондиционером. В части отделений ремонт старый: потёртые стены, старые розетки и бра, механические кровати, старые шерстяные одеяла. Территория большая, с клумбами и газоном, въезд через КПП.</p>
+</section>
+
+<section id="zvonok"><h2>Что спросить</h2>
+<h3>Врача в больнице РАН</h3>
+<ol>
+<li>Нужен ли папе онколог, и какой: нейроонколог (РНХИ им. Поленова, Центр Алмазова) или общий онколог, если КТ тела что-то найдёт?</li>
+<li>Если нужна консультация ГКОД или другого онкоцентра, можете ли вы отправить запрос на телемедицину «врач–врач»?</li>
+<li>Если паллиативный статус, кто выдаёт заключение врачебной комиссии для хосписа или паллиативного отделения?</li>
+</ol>
+<h3>В ГКОД, (812) 607-03-03</h3>
+<ol>
+<li>Принимаете ли пациентов с подозрением на опухоль спинного мозга без гистологии? Если нет, куда направляете?</li>
+<li>Лечит ли ваша радиотерапия опухоли головного и спинного мозга?</li>
+<li>Наш район прикрепления у вас обслуживается? (ЦАОП на Ветеранов: только Кировский.)</li>
+<li>Есть ли у вас паллиативные койки или кабинет паллиативной помощи?</li>
+</ol>
+<p class="meta">Где получить паллиативную помощь в своём районе, круглосуточно подскажет паллиативная служба фонда AdVita: <a href="tel:88007008902">8-800-700-89-02</a> (по презентации на сайте Онкоцентра им. Напалкова).</p>
+</section>
+
+<section id="src"><h2>Источники</h2>
+<ul class="src">
+<li><a href="https://oncospb.ru/about/spisok-otdelenij/tsentr-ambulatornoj-onkologicheskoj-pomoshchi" target="_blank">oncospb.ru, ЦАОП</a>: адрес, запись, документы, услуги</li>
+<li><a href="https://oncospb.ru/about/spisok-otdelenij" target="_blank">oncospb.ru, список отделений</a>; <a href="https://oncospb.ru/therapy" target="_blank">лечение</a>: профили, нейроонкологии и паллиатива нет</li>
+<li><a href="https://oncospb.ru/contacts" target="_blank">oncospb.ru, контакты</a>: телефоны, часы, посещения, корпуса</li>
+<li><a href="https://oncospb.ru/patients/marshrutizatsiya-patsienta" target="_blank">oncospb.ru, маршрутизация</a>: районы; <a href="https://oncospb.ru/patients/faq" target="_blank">вопросы</a>: телемедицина врач–врач</li>
+<li>Яндекс Карты: <a href="https://yandex.ru/maps/org/gorodskoy_klinicheskiy_onkologicheskiy_dispanser/1115276267/" target="_blank">ГКОД</a>, <a href="https://yandex.ru/maps/org/gorodskoy_klinicheskiy_onkologicheskiy_dispanser_poliklinicheskoye_otdeleniye/1446703788/" target="_blank">поликлиника</a>, <a href="https://yandex.ru/maps/org/gorodskoy_klinicheskiy_onkologicheskiy_dispanser_dnevnoy_statsionar_meditsinskoy_reabilitatsii_15/170293149174/" target="_blank">Берёзовая, отд. № 15</a>: отзывы и фото</li>
+<li>2ГИС: <a href="https://2gis.ru/spb/firm/70000001051057142" target="_blank">ЦАОП</a>, <a href="https://2gis.ru/spb/firm/5348552838731632" target="_blank">ГКОД</a>; <a href="https://prodoctorov.ru/spb/lpu/68671-gorodskoy-onkologicheskiy-dispanser-na-veteranov/" target="_blank">ПроДокторов</a>; <a href="https://doctu.ru/spb/clinic/gorodskojj-klinicheskijj-onkologicheskijj-dispanser" target="_blank">Doctu</a></li>
+<li><a href="https://oncocentre.ru/wp-content/uploads/2025/06/Palliativnaya-pomoshh-v-SanktPeterburge.pdf" target="_blank">«Паллиативная помощь в Санкт-Петербурге»</a>, AdVita, на сайте Онкоцентра им. Напалкова</li>
+</ul></section>
+
+</div></main>
+<footer>Сводка по открытым источникам, не медицинское заключение. 29.12.2026</footer>
+</body></html>
